@@ -1,9 +1,9 @@
 
 <h1> Hi! My name is Gabriel Mazzotti!</h1>
 
-- 🔭 Mobile Developer
+- 🔭 Fullstack Developer
 - 🌱 Computer Science
-- 💻 [My Portfolio](https://portifolio.gabrielmazzotti.com.br/)
+- 💻 [My Portfolio](https://gabrielmazzotti.com.br/)
 - 🚩 [Just guess](https://guessflag.gabrielmazzotti.com.br/)
 
 <h2>Networks</h2>
