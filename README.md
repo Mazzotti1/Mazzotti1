@@ -18,8 +18,8 @@
 </div>
 
    <div>
-       <img height="180em" width="400" src="https://github-readme-stats-sigma-five.vercel.app/api?username=mazzotti1&count_private=true&show_icons=true&theme=tokyonight&include_all_commits=true">
+       <img height="180em" width="400" src="https://github-stats-extended.vercel.app/api?username=mazzotti1&count_private=true&show_icons=true&theme=tokyonight&include_all_commits=true">
 
-   <img height="180em" width="400" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=mazzotti1&layout=compact&theme=tokyonight">
+   <img height="180em" width="400" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mazzotti1&layout=compact&theme=tokyonight">
  </div>
 
