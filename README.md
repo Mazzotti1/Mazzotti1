@@ -4,7 +4,7 @@
 - 🔭 Fullstack Developer
 - 🌱 Computer Science
 - 💻 [My Portfolio](https://gabrielmazzotti.com.br/)
-- 🚩 [Just guess](https://guessflag.gabrielmazzotti.com.br/)
+- 🚩 [Just guess](https://guessflag.gabrielmazzotti.com.br/#/login)
 
 <h2>Networks</h2>
 
